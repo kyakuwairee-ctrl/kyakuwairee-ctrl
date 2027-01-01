@@ -15,6 +15,8 @@ Projects
 - Sales Performance Dashboard (Power BI)
 - Churn Data Analysis (Python)
 - Sales Trend Analysis (Excel / Power BI)
+- Tableau Sales Dashboard (Tableau)
+- Revenue vs Expenses Dashboard (Power BI)
 
 Education
 - BA Economics, Makerere University
