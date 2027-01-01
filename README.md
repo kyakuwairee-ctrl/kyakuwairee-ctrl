@@ -9,9 +9,12 @@ I build Power BI dashboards and analyse business performance by branch, product,
 Power BI | SQL | Tableau | Advanced Excel | Power Query | Python (Google Colab)
 
 Projects
-- E-commerce SQL Analysis
-- Sales Performance Dashboard
-- Customer Churn Analysis
+- Retail Sales Dashboard (Power BI)
+- E-commerce SQL Analysis (SQL)
+- Sales Profit Dashboard (Power BI)
+- Sales Performance Dashboard (Power BI)
+- Churn Data Analysis (Python)
+- Sales Trend Analysis (Excel / Power BI)
 
 Education
 - BA Economics, Makerere University
